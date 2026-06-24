@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡ACCESO DENEGADO! - El Secreto de Waz</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            /* Un fondo oscuro, dramático y tecnológico digno de un "hackeo" */
+            background: radial-gradient(circle, #0f172a 0%, #020617 100%);
+            min-height: 100vh;
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        /* --- CONTENEDOR DE LA ALERTA CÓMICA --- */
+        .waz-panel {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 2px solid #eab308; /* Borde dorado CR7 */
+            border-radius: 20px;
+            max-width: 550px;
+            width: 100%;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 0 0 30px rgba(234, 179, 8, 0.2);
+            animation: popIn 0.5s ease-out;
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.9); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* --- ELEMENTOS DEL CONTENIDO --- */
+        .waz-panel__emoji {
+            font-size: 4.5rem;
+            margin-bottom: 15px;
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .waz-panel__title {
+            color: #eab308; /* Dorado */
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .waz-panel__confession {
+            background: rgba(15, 23, 42, 0.6);
+            border-radius: 12px;
+            padding: 20px;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #cbd5e1;
+            margin-bottom: 25px;
+            border-left: 4px solid #ef4444; /* Rojo de Portugal/Al-Nassr */
+        }
+
+        .waz-panel__highlight {
+            color: #f43f5e;
+            font-weight: 700;
+            display: block;
+            margin-top: 10px;
+            font-size: 1.3rem;
+        }
+
+        .waz-panel__slogan {
+            font-size: 1.5rem;
+            font-weight: 900;
+            color: #ffffff;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(255,255,255,0.5);
+        }
+
+        /* --- BOTÓN DE RETORNO --- */
+        .waz-panel__button {
+            display: inline-block;
+            background: linear-gradient(135deg, #eab308, #ca8a04);
+            color: #0f172a;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(234, 179, 8, 0.4);
+        }
+
+        .waz-panel__button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(234, 179, 8, 0.6);
+            background: linear-gradient(135deg, #facc15, #eab308);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PANEL PRINCIPAL -->
+    <div class="waz-panel">
+        
+        <span class="waz-panel__emoji">⚠️🙅‍♂️</span>
+        
+        <h1 class="waz-panel__title">¡Acceso Denegado por el Sistema!</h1>
+        
+        <div class="waz-panel__confession">
+            <p>Has intentado cargar demasiados datos del Barcelona y de la Scaloneta, pero tu cortafuegos interno ha saltado.</p>
+            <span class="waz-panel__highlight">
+                ¡Elegiste NO VER porque eres un CRISTIANO LOVER de corazón como el mismísimo Waz! 🤖🍌
+            </span>
+        </div>
+        
+        <p class="waz-panel__slogan">¡¡¡SIUUUUUUU!!! 🇵🇹🐐</p>
+        
+        <!-- Enlace para volver atrás -->
+        <a href="index.html" class="waz-panel__button">Volver con arrepentimiento</a>
+        
+    </div>
+
+</body>
+</html>
